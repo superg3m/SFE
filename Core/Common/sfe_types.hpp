@@ -1,7 +1,8 @@
 #pragma once
 #include <stdint.h>
 
-// Acting as size_t
+
+#include <cstddef> // Acting as std::size_t
 using u8  = uint8_t;
 using u16 = uint16_t;
 using u32 = uint32_t;

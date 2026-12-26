@@ -60,7 +60,7 @@ namespace GFX {
         GLenum gl_type; // float, int
         bool normalized;
         bool is_integer;     
-        size_t data_size;
+        std::size_t data_size;
         int is_instanced;
     };
 }

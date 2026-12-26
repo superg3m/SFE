@@ -13,7 +13,7 @@ namespace GFX {
         glCheckError(glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, this->id));
     }
 
-    void IndexBuffer::allocate(size_t buffer_size, void* buffer_data) {
+    void IndexBuffer::allocate(std::size_t buffer_size, void* buffer_data) {
         glCheckError(glGenBuffers(1, &this->id));
         
         this->bind();

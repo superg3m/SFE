@@ -17,6 +17,6 @@ namespace GFX {
         static IndexBuffer Create(DS::Vector<unsigned int> data);
         void bind() const;
     private:
-        void allocate(size_t buffer_size, void* buffer_data);
+        void allocate(std::size_t buffer_size, void* buffer_data);
     };
 }

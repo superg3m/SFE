@@ -67,7 +67,7 @@ namespace GFX {
             #if 0
                 this->bind();
                 void *ptr = glCheckError(glMapBuffer(GL_ARRAY_BUFFER, GL_WRITE_ONLY));
-                size_t buffer_size = sizeof(T) * buffer.count();
+                std::size_t buffer_size = sizeof(T) * buffer.count();
                 Memory::Copy(ptr, buffer_size, buffer.data(), buffer_size);
                 glCheckError(glUnmapBuffer(GL_ARRAY_BUFFER));
             #else
@@ -78,6 +78,6 @@ namespace GFX {
 
         void bind() const;
     private:
-        void allocate(size_t buffer_size, void* buffer_data);
+        void allocate(std::size_t buffer_size, void* buffer_data);
     };
 }

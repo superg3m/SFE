@@ -6,7 +6,7 @@ namespace GFX {
         Font font;
         stbtt_fontinfo info;
 
-        size_t file_size = 0;
+        std::size_t file_size = 0;
         Error error = Error::SUCCESS;
         u8* ttf_data = Platform::ReadEntireFile(font_path, file_size, error);
         RUNTIME_ASSERT_MSG(error == Error::SUCCESS, "%s\n", getErrorString(error));   

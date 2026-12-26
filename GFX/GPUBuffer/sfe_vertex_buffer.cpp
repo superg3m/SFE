@@ -5,7 +5,7 @@ namespace GFX {
         glCheckError(glBindBuffer(GL_ARRAY_BUFFER, this->id));
     }
 
-    void VertexBuffer::allocate(size_t buffer_size, void* buffer_data) {
+    void VertexBuffer::allocate(std::size_t buffer_size, void* buffer_data) {
         glCheckError(glGenBuffers(1, &this->id));
         
         this->bind();
